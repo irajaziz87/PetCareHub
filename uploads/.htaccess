@@ -1,0 +1,7 @@
+# Uploaded files are images only.
+# 1. Never run scripts from this folder, even if someone manages to upload one.
+<FilesMatch "\.(php|phtml|php[0-9]|phar|pl|py|cgi|sh|html?|svg)$">
+    Require all denied
+</FilesMatch>
+# 2. Do not list the folder contents.
+Options -Indexes

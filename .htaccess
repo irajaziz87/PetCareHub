@@ -1,0 +1,12 @@
+# PetCare Hub – Apache settings for XAMPP
+# Do not show folder listings
+Options -Indexes
+
+# Allow pet photos up to 2 MB (plus a little room for the rest of the form)
+<IfModule mod_php.c>
+    php_value upload_max_filesize 3M
+    php_value post_max_size 8M
+</IfModule>
+
+# Friendly error page for "forbidden" (e.g. someone opening /data/users.json)
+ErrorDocument 403 "Access to this file is not allowed."

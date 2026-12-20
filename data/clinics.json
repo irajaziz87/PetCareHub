@@ -1,0 +1,139 @@
+[
+    {
+        "clinic_id": 1,
+        "name": "Green Valley Veterinary Hospital",
+        "address": "Plot 21, D Ground, Peoples Colony No. 1",
+        "city": "Faisalabad",
+        "contact_no": "041-8723456",
+        "email": "info@greenvalley.test",
+        "description": "A full-service animal hospital open seven days a week, with modern surgery, in-house laboratory and a caring team for dogs, cats and small pets.",
+        "working_days": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+        ],
+        "open_time": "09:00",
+        "close_time": "21:00",
+        "services": [
+            "General Check-ups",
+            "Vaccinations",
+            "Surgery",
+            "Dental Care",
+            "Emergency Care",
+            "Laboratory Tests"
+        ],
+        "cover": "assets/images/clinic-reception.jpg",
+        "logo": "",
+        "status": "Active",
+        "blocked_slots": [
+            {
+                "block_id": 1,
+                "vet_id": 0,
+                "date": "2026-12-22",
+                "time": "13:00",
+                "reason": "Staff meeting"
+            }
+        ],
+        "created_at": "2026-08-22 01:45:31",
+        "opening_hours": "Every day, 9:00 AM – 9:00 PM"
+    },
+    {
+        "clinic_id": 2,
+        "name": "Paws & Whiskers Pet Clinic",
+        "address": "45-B, Main Boulevard, Gulberg III",
+        "city": "Lahore",
+        "contact_no": "042-35761234",
+        "email": "hello@pawswhiskers.test",
+        "description": "A friendly neighbourhood clinic known for gentle feline care, skin and allergy treatment, and practical nutrition advice for every life stage.",
+        "working_days": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat"
+        ],
+        "open_time": "10:00",
+        "close_time": "19:00",
+        "services": [
+            "Feline Care",
+            "Vaccinations",
+            "Skin & Allergy Treatment",
+            "Grooming",
+            "Nutrition Advice"
+        ],
+        "cover": "assets/images/clinic-exam-room.jpg",
+        "logo": "",
+        "status": "Active",
+        "blocked_slots": [],
+        "created_at": "2026-08-22 01:45:31",
+        "opening_hours": "Mon–Sat, 10:00 AM – 7:00 PM"
+    },
+    {
+        "clinic_id": 3,
+        "name": "City Animal Care Centre",
+        "address": "Shop 7, Jinnah Super Market, F-7 Markaz",
+        "city": "Islamabad",
+        "contact_no": "051-2654321",
+        "email": "care@cityanimal.test",
+        "description": "Preventive care, dentistry and diagnostics in the heart of Islamabad. Our in-house lab gives same-day results for most blood tests.",
+        "working_days": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat"
+        ],
+        "open_time": "09:00",
+        "close_time": "17:00",
+        "services": [
+            "General Check-ups",
+            "Dental Care",
+            "Laboratory Tests",
+            "Vaccinations",
+            "Microchipping"
+        ],
+        "cover": "assets/images/clinic-lab.jpg",
+        "logo": "",
+        "status": "Active",
+        "blocked_slots": [],
+        "created_at": "2026-08-22 01:45:31",
+        "opening_hours": "Mon–Sat, 9:00 AM – 5:00 PM"
+    },
+    {
+        "clinic_id": 4,
+        "name": "Happy Tails Veterinary Clinic",
+        "address": "Block 5, Khayaban-e-Roomi, Clifton",
+        "city": "Karachi",
+        "contact_no": "021-35871122",
+        "email": "team@happytails.test",
+        "description": "Surgery and emergency care with special experience in birds and exotic pets. Comfortable boarding is available for recovering patients.",
+        "working_days": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri"
+        ],
+        "open_time": "11:00",
+        "close_time": "20:00",
+        "services": [
+            "Surgery",
+            "Emergency Care",
+            "Exotic & Bird Care",
+            "X-Ray",
+            "Boarding"
+        ],
+        "cover": "assets/images/clinic-surgery.jpg",
+        "logo": "",
+        "status": "Active",
+        "blocked_slots": [],
+        "created_at": "2026-08-22 01:45:31",
+        "opening_hours": "Mon–Fri, 11:00 AM – 8:00 PM"
+    }
+]
